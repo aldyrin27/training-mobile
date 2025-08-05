@@ -1,0 +1,126 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "admin@mail.com",
+      "password": "123",
+      "role": "admin",
+      "phoneNumber": "08123456789",
+      "address": "Jakarta"
+    },
+    {
+      "id": 2,
+      "email": "aldy@mail.com",
+      "password": "123",
+      "role": "admin",
+      "phoneNumber": "08123456789",
+      "address": "Jakarta"
+    },
+    {
+      "id": 3,
+      "email": "reader@mail.com",
+      "password": "123",
+      "role": "customer",
+      "phoneNumber": "08123456789",
+      "address": "Jakarta"
+    },
+    {
+      "id": 4,
+      "email": "customer@mail.com",
+      "password": "123",
+      "role": "customer",
+      "phoneNumber": "08123456789",
+      "address": "Jakarta"
+    },
+    {
+      "id": 5
+    },
+    {
+      "email": "baru@mail.com",
+      "password": "123",
+      "phoneNumber": "123",
+      "role": "admin",
+      "address": "jakarta",
+      "id": 6
+    },
+    {
+      "email": "baru123@mail.com",
+      "password": "123",
+      "phoneNumber": "123",
+      "role": "admin",
+      "address": "jakarta",
+      "id": 7
+    },
+    {
+      "id": 8
+    },
+    {
+      "email": "kamis123@mail.com",
+      "password": "123",
+      "phoneNumber": "123",
+      "role": "admin",
+      "address": "bandung",
+      "id": 9
+    }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "title": "Para Calon Capres 2024",
+      "slug": "Para-Calon-Capres-2024",
+      "content": "Para Calon Presiden 2024 adalah 1. Prabowo Subianto, 2. Anies Baswedan, 3. Ganjar Pranowo",
+      "imgUrl": "https://statik.tempo.co/data/2023/06/25/id_1214748/1214748_720.jpg",
+      "categoryId": 1,
+      "authorId": 1
+    },
+    {
+      "id": 2,
+      "title": "New Iphone in 2024",
+      "slug": "New-Iphone-in-2024",
+      "content": "Iphone terbaru keluaran Apple adalah Iphone 15, Iphone 15 Plus, Iphone 15 Pro, dan Iphone 15 Pro Max",
+      "imgUrl": "https://cdn.antaranews.com/cache/1200x800/2023/09/13/IMG_20230913_111924.jpg",
+      "categoryId": 2,
+      "authorId": 1
+    },
+    {
+      "id": 3,
+      "title": "6 Jenis Emosi yang Dialami Manusia",
+      "slug": "6-Jenis-Emosi-yang-Dialami-Manusia",
+      "content": "Emosi adalah reaksi manusia terhadap suatu peristiwa atau situasi. Setiap orang pasti pernah merasakan emosi, baik emosi positif maupun negatif. Dilansir dari Verywell Mind, menurut psikolog Paul Eckman ada enam emosi dasar yang menurutnya dialami oleh manusia. Apa saja itu? Berikut penjelasan lengkapnya. 1. Bahagia, 2. Kesedihan, 3. Takut, 4. Jijik, 5. Marah, 6. Terkejut",
+      "imgUrl": "https://doktersehat.com/wp-content/uploads/2019/12/macam-macam-emosi-doktersehat.jpg",
+      "categoryId": 3,
+      "authorId": 2
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Politics"
+    },
+    {
+      "id": 2,
+      "name": "Tech"
+    },
+    {
+      "id": 3,
+      "name": "Life"
+    }
+  ],
+  "tags": [
+    {
+      "id": 1,
+      "postId": 1,
+      "name": "Politics"
+    },
+    {
+      "id": 2,
+      "postId": 2,
+      "name": "Tech"
+    },
+    {
+      "id": 3,
+      "postId": 3,
+      "name": "Life"
+    }
+  ]
+}
